@@ -1,5 +1,4 @@
 # Bill Payment Portal
-# Bill Payment Portal
 
 A modern, responsive web application for collecting customer data and processing bill payments for mobile services and utilities in Sri Lanka.
 
